@@ -1,0 +1,127 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+>
+    <Dialog
+        title="{i18n>profile.title}"
+        draggable="true"
+        resizable="true"
+        contentWidth="420px"
+        class="profileDialog"
+    >
+        <content>
+            <VBox class="sapUiMediumMargin profileContent">
+
+                <!-- User Info -->
+                <HBox
+                    alignItems="Center"
+                    class="sapUiSmallMarginBottom profileHeader"
+                >
+                    <Avatar
+                        src="{ui>/currentUser/image}"
+                        displaySize="L"
+                        displayShape="Circle"
+                        class="sapUiSmallMarginEnd profileAvatar"
+                    />
+                    <VBox>
+                        <Text
+                            text="{ui>/currentUser/name}"
+                            class="sapUiMediumMarginBottom profileUserName"
+                        />
+                        <Text text="{ui>/currentUser/position}" />
+                        <Text text="{ui>/currentUser/email}" />
+                        <Text text="{ui>/currentUser/phone}" />
+                    </VBox>
+                </HBox>
+
+                <Toolbar class="profileToolbar">
+                    <Title text="{i18n>profile.leaveBalance}" />
+                </Toolbar>
+
+                <!-- Leave Balances -->
+                <List inset="false" class="profileLeaveList">
+
+                    <!-- Casual Leave -->
+                    <CustomListItem>
+                        <VBox class="profileLeaveItem">
+                            <Text
+                                text="{i18n>profile.cl}"
+                                class="profileLeaveTitle"
+                            />
+                            <HBox class="profileLeaveStats">
+                                <VBox class="leaveBox used">
+                                    <Text text="Used" />
+                                    <Text text="{ui>/currentUser/leaveBalance/casual/used}" />
+                                </VBox>
+                                <VBox class="leaveBox pending">
+                                    <Text text="Pending" />
+                                    <Text text="{ui>/currentUser/leaveBalance/casual/pending}" />
+                                </VBox>
+                                <VBox class="leaveBox remaining">
+                                    <Text text="Remaining" />
+                                    <Text text="{ui>/currentUser/leaveBalance/casual/remaining}" />
+                                </VBox>
+                            </HBox>
+                        </VBox>
+                    </CustomListItem>
+
+                    <!-- Sick Leave -->
+                    <CustomListItem>
+                        <VBox class="profileLeaveItem">
+                            <Text
+                                text="{i18n>profile.sl}"
+                                class="profileLeaveTitle"
+                            />
+                            <HBox class="profileLeaveStats">
+                                <VBox class="leaveBox used">
+                                    <Text text="Used" />
+                                    <Text text="{ui>/currentUser/leaveBalance/sick/used}" />
+                                </VBox>
+                                <VBox class="leaveBox pending">
+                                    <Text text="Pending" />
+                                    <Text text="{ui>/currentUser/leaveBalance/sick/pending}" />
+                                </VBox>
+                                <VBox class="leaveBox remaining">
+                                    <Text text="Remaining" />
+                                    <Text text="{ui>/currentUser/leaveBalance/sick/remaining}" />
+                                </VBox>
+                            </HBox>
+                        </VBox>
+                    </CustomListItem>
+
+                    <!-- Annual Leave -->
+                    <CustomListItem>
+                        <VBox class="profileLeaveItem">
+                            <Text
+                                text="{i18n>profile.al}"
+                                class="profileLeaveTitle"
+                            />
+                            <HBox class="profileLeaveStats">
+                                <VBox class="leaveBox used">
+                                    <Text text="Used" />
+                                    <Text text="{ui>/currentUser/leaveBalance/annual/used}" />
+                                </VBox>
+                                <VBox class="leaveBox pending">
+                                    <Text text="Pending" />
+                                    <Text text="{ui>/currentUser/leaveBalance/annual/pending}" />
+                                </VBox>
+                                <VBox class="leaveBox remaining">
+                                    <Text text="Remaining" />
+                                    <Text text="{ui>/currentUser/leaveBalance/annual/remaining}" />
+                                </VBox>
+                            </HBox>
+                        </VBox>
+                    </CustomListItem>
+
+                </List>
+            </VBox>
+        </content>
+
+        <endButton>
+            <Button
+                text="{i18n>profile.button.close}"
+                press="onCloseProfile"
+            />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

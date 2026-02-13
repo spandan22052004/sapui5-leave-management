@@ -1,0 +1,129 @@
+{
+  "_version": "1.81.0",
+  "sap.app": {
+    "id": "sample.project3",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.1",
+      "toolsId": "058063f6-bd0d-45dc-972b-6b1304fe1d33"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.144.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "sample.project3.i18n.i18n"
+        }
+      },
+      "employeeModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/employeeModel.json"
+      },
+      "leaveModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/leaveModel.json"
+      },
+      "holidayModel":{
+        "type": "sap.ui.model.json.JSONModel",
+        "uri":"model/holidayModel.json"
+      },
+      "ui": {
+        "type": "sap.ui.model.json.JSONModel",
+        "settings": {
+          "isLoggedIn": false,
+          "role": "",
+          "currentUser": {}
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "sample.project3.view",
+        "async": true,
+        "viewPath": "sample.project3.view"
+      },
+      "routes": [
+        {
+          "name": "RouteLogin",
+          "pattern": ":?query:",
+          "target": [
+            "TargetLogin"
+          ]
+        },
+        {
+          "name": "dashboard",
+          "pattern": "dashboard",
+          "target": [
+            "TargetDashboard"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetLogin": {
+          "id": "Login",
+          "name": "Login"
+        },
+        "TargetDashboard": {
+          "id": "Dashboard",
+          "name": "Dashboard"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "sample.project3.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

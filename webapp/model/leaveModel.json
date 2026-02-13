@@ -1,0 +1,68 @@
+{
+  "leaves": [
+    {
+      "leaveId": "L001",
+      "empId": "E101",
+      "type": "CASUAL",
+      "startDate": "2026-01-10",
+      "endDate": "2026-01-12",
+      "status": "PENDING",
+      "reason": "Family event",
+      "days":3
+    },
+    {
+      "leaveId": "L002",
+      "empId": "E101",
+      "type": "SICK",
+      "startDate": "2026-01-05",
+      "endDate": "2026-01-06",
+      "status": "APPROVED",
+      "reason": "Fever",
+      "days":2
+    },
+    {
+      "leaveId": "L003",
+      "empId": "E102",
+      "type": "ANNUAL",
+      "startDate": "2026-01-15",
+      "endDate": "2026-01-20",
+      "status": "PENDING",
+      "reason": "Vacation",
+      "days":6
+    },
+     {
+      "leaveId": "L004",
+      "empId": "E102",
+      "type": "SICK",
+      "startDate": "2026-01-05",
+      "endDate": "2026-01-06",
+      "status": "PENDING",
+      "reason": "Fever",
+      "days":2
+    },
+    {
+      "leaveId": "L005",
+      "empId": "E103",
+      "type": "ANNUAL",
+      "startDate": "2026-01-04",
+      "endDate": "2026-01-04",
+      "status": "PENDING",
+      "reason": "Vacation",
+      "days":1
+    },
+    {
+      "leaveId": "L006",
+      "empId": "E102",
+      "type": "ANNUAL",
+      "startDate": "2026-01-10",
+      "endDate": "2026-01-12",
+      "status": "PENDING",
+      "reason": "Amni",
+      "days":3
+    }
+  ],
+
+
+
+  "notifications": []
+}

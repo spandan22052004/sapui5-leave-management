@@ -1,0 +1,71 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    controllerName="sample.project3.controller.EmpLayout.track.TrackLeave"
+>
+    <VBox class="sapUiSmallMargin">
+        <Title
+            text="{i18n>trackLeave.title}"
+            level="H3"
+        />
+
+        <Table
+            id="trackLeaveTable"
+            growing="true"
+            growingScrollToLoad="true"
+            items="{
+                path: 'leaveModel>/leaves',
+                sorter: {
+                    path: 'startDate',
+                    descending: true
+                }
+            }"
+        >
+            <columns>
+                <Column>
+                    <Text text="{i18n>trackLeave.column.leaveId}" />
+                </Column>
+                <Column>
+                    <Text text="{i18n>trackLeave.column.status}" />
+                </Column>
+                <Column>
+                    <Text text="{i18n>trackLeave.column.startDate}" />
+                </Column>
+                <Column>
+                    <Text text="{i18n>trackLeave.column.endDate}" />
+                </Column>
+                <Column>
+                    <Text text="{i18n>trackLeave.column.type}" />
+                </Column>
+                <Column hAlign="Center">
+                    <Text text="{i18n>trackLeave.column.action}" />
+                </Column>
+            </columns>
+
+            <items>
+                <ColumnListItem>
+                    <cells>
+                        <Text text="{leaveModel>leaveId}" />
+
+                        <ObjectStatus
+                            text="{leaveModel>status}"
+                            state="{= ${leaveModel>status} === 'APPROVED' ? 'Success' : ${leaveModel>status} === 'REJECTED' ? 'Error' : 'Warning'}"
+                        />
+
+                        <Text text="{leaveModel>startDate}" />
+                        <Text text="{leaveModel>endDate}" />
+                        <Text text="{leaveModel>type}"/>
+
+                        <Button
+                            icon="sap-icon://delete"
+                            type="Transparent"
+                            visible="{= ${leaveModel>status} === 'PENDING' }"
+                            press=".onDeleteLeave"
+                        />
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </VBox>
+</mvc:View>

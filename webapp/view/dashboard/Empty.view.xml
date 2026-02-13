@@ -1,0 +1,24 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+>
+    <Page showHeader="false">
+        <content>
+            <VBox
+                class="sapUiLargeMargin"
+                alignItems="Center"
+                justifyContent="Center"
+            >
+                <core:Icon
+                    src="sap-icon://home"
+                    size="3rem"
+                />
+                <Text
+                    text="Select an option from the left menu"
+                    class="sapUiMediumMarginTop"
+                />
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,129 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:forms="sap.ui.layout.form"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    controllerName="sample.project3.controller.EmpLayout.apply.ApplyLeave"
+>
+    <VBox class="sapUiMediumMargin applyLeavePage">
+        <forms:SimpleForm
+            editable="true"
+            layout="ResponsiveGridLayout"
+            labelSpanL="4"
+            labelSpanM="4"
+            columnsL="2"
+            columnsM="2"
+            class="applyLeaveForm"
+        >
+            <!-- Employee Info -->
+            <Label text="{i18n>applyLeave.label.empId}" />
+            <Input
+                value="{ui>/currentUser/empId}"
+                enabled="false"
+            />
+
+            <Label text="{i18n>applyLeave.label.name}" />
+            <Input
+                value="{ui>/currentUser/name}"
+                enabled="false"
+            />
+
+            <!-- Leave Type -->
+            <Label text="{i18n>applyLeave.label.leaveType}" />
+            <Select selectedKey="{apply>/type}">
+                <items>
+                    <core:Item
+                        key="SICK"
+                        text="Sick Leave"
+                    />
+                    <core:Item
+                        key="CASUAL"
+                        text="Casual Leave"
+                    />
+                    <core:Item
+                        key="ANNUAL"
+                        text="Annual Leave"
+                    />
+                </items>
+            </Select>
+
+            <!-- Dates -->
+            <Label text="{i18n>applyLeave.label.fromDate}" />
+            <DatePicker
+                value="{apply>/startDate}"
+                valueFormat="yyyy-MM-dd"
+                displayFormat="long"
+                required="true"
+            />
+
+            <Label text="{i18n>applyLeave.label.toDate}" />
+            <DatePicker
+                value="{apply>/endDate}"
+                valueFormat="yyyy-MM-dd"
+                displayFormat="long"
+                required="true"
+            />
+
+            <!-- Reason -->
+            <Label text="{i18n>applyLeave.label.reason}" />
+            <TextArea
+                id="leaveReasonID"
+                value="{apply>/reason}"
+                rows="3"
+                growing="true"
+                required="true"
+            />
+
+            <!-- Action -->
+            <Label />
+            <Button
+                text="{i18n>applyLeave.button.apply}"
+                type="Emphasized"
+                press="onApplyLeave"
+            />
+        </forms:SimpleForm>
+
+        <!-- Approver -->
+        <VBox class="sapUiMediumMarginTop applyLeaveSection">
+            <Title
+                text="{i18n>applyLeave.approval.title}"
+                level="H4"
+            />
+            <HBox>
+                <Text
+                    text="{i18n>applyLeave.approval.approverName}"
+                    class="sapUiSmallMarginEnd"
+                />
+                <Text
+                    text="{approver>/managerName}"
+                    class="sapUiBoldText applyLeaveApprover"
+                />
+            </HBox>
+        </VBox>
+
+        <!-- Holidays -->
+        <VBox class="sapUiMediumMarginTop applyLeaveSection">
+            <Title
+                text="{i18n>applyLeave.holidays.title}"
+                level="H4"
+            />
+            <List
+                items="{monthHolidays>/holidays}"
+                noDataText="No holidays this month"
+                class="applyLeaveHolidayList"
+            >
+                <StandardListItem
+                    title="{monthHolidays>name}"
+                    description="{monthHolidays>occasion}"
+                    info="{monthHolidays>date}"
+                    infoState="Information"
+                />
+            </List>
+        </VBox>
+
+        <core:Fragment
+            fragmentName="sample.project3.view.fragments.Notification"
+            type="XML"
+        />
+    </VBox>
+</mvc:View>

@@ -1,0 +1,49 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.uxap"
+    xmlns:apply="sample.project3.EmpLayout.apply"
+    xmlns:track="sample.project3.EmpLayout.track"
+    controllerName="sample.project3.controller.dashboard.Employee"
+    height="100%">
+
+    <ObjectPageLayout
+        id="ObjectPageLayout"
+        enableLazyLoading="true"
+        useIconTabBar="true">
+
+        <sections>
+
+            <!-- APPLY LEAVE -->
+            <ObjectPageSection
+                id="applyLeave"
+                title="{i18n>employee.applyLeave.title}"
+                titleUppercase="false">
+
+                <subSections>
+                    <ObjectPageSubSection titleUppercase="false">
+                        <blocks>
+                            <apply:ApplyLeave />
+                        </blocks>
+                    </ObjectPageSubSection>
+                </subSections>
+            </ObjectPageSection>
+
+            <!-- TRACK LEAVE -->
+            <ObjectPageSection
+                id="trackLeave"
+                title="{i18n>employee.trackLeave.title}"
+                titleUppercase="false">
+
+                <subSections>
+                    <ObjectPageSubSection titleUppercase="false">
+                        <blocks>
+                            <track:TrackLeave />
+                        </blocks>
+                    </ObjectPageSubSection>
+                </subSections>
+            </ObjectPageSection>
+
+        </sections>
+
+    </ObjectPageLayout>
+</mvc:View>

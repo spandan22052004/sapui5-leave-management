@@ -1,0 +1,37 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <VBox class="sapUiMediumMarginTop applyLeaveSection notificationSection">
+
+        <HBox
+            justifyContent="SpaceBetween"
+            alignItems="Center"
+            class="notificationHeader">
+            <Title text="{i18n>notification.title}" level="H4" />
+            <Text
+                text="{= ${notificationModel>/notifications}.length }"
+                class="notificationCount" />
+        </HBox>
+
+        <List
+            items="{notificationModel>/notifications}"
+            noDataText="{i18n>notification.nodatatext}"
+            class="notificationList">
+
+            <StandardListItem
+                title="{notificationModel>message}"
+                description="{
+                path:'notificationModel>timestamp',
+                formatter :'.formatter.formatTimestamp'
+                }"
+                info="{notificationModel>type}"
+                infoState="Information"
+                type="Inactive"
+                class="notificationItem
+                    {= ${notificationModel>read} ? 'read' : 'unread' }" />
+
+        </List>
+    </VBox>
+
+</core:FragmentDefinition>

@@ -1,0 +1,56 @@
+<mvc:View
+    controllerName="sample.project3.controller.dashboard.PendingLeave"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc">
+
+    <Page title="{i18n>pending.title}">
+        <content>
+
+            <SearchField
+                width="80%"
+                placeholder="{i18n>pending.searchbox.placeholder}"
+                liveChange="onSearchPendingLeaves"
+                class="sapUiSmallMargin"/>
+
+            <List
+                id="pendingLeaveList"
+                items="{managerModel>/pendingLeaves}">
+
+                <CustomListItem>
+                    <VBox class="sapUiSmallMargin">
+
+                        <ObjectHeader
+                            title="{managerModel>empName}"
+                            number="{managerModel>type}"/>
+
+                        <Text
+                            text="From: {managerModel>startDate}  To: {managerModel>endDate}"/>
+
+                        <Text text="Reason: {managerModel>reason}"/>
+                        <Text text="Actual Leave Day : {managerModel>actualDay}"/>
+
+                        <HBox
+                            justifyContent="End"
+                            class="sapUiSmallMarginTop">
+
+                            <Button
+                                text="{i18n>pending.btn.approve}"
+                                type="Accept"
+                                press="onApprove"/>
+
+                            <Button
+                                text="{i18n>pending.btn.reject}"
+                                type="Reject"
+                                class="sapUiTinyMarginBegin"
+                                press="onReject"/>
+
+                        </HBox>
+
+                    </VBox>
+                </CustomListItem>
+
+            </List>
+
+        </content>
+    </Page>
+</mvc:View>

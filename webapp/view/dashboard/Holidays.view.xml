@@ -1,0 +1,29 @@
+<mvc:View
+    controllerName="sample.project3.controller.dashboard.Holidays"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        title="{i18n>holiday.title}"
+        class="holidayPage">
+
+        <content>
+            <List
+                items="{holidayModel>/holidays}"
+                growing="true"
+                growingScrollToLoad="true"
+                class="holidayList">
+
+                <StandardListItem
+                    title="{holidayModel>name}"
+                    description="{holidayModel>occasion}"
+                    info="{holidayModel>date}"
+                    infoState="Information"
+                    icon="sap-icon://calendar"
+                    class="holidayListItem"/>
+
+            </List>
+        </content>
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,333 @@
+/* ===============================
+   Apply Leave – Root Container
+   =============================== */
+.applyLeavePage {
+    background: var(--sapBackgroundColor);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   Form Styling
+   =============================== */
+.applyLeavePage .applyLeaveForm {
+    background: var(--sapGroup_ContentBackground);
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+}
+
+/* Labels */
+.applyLeavePage .sapMLabel {
+    font-weight: 600;
+    color: var(--sapTextColor);
+}
+
+/* ===============================
+   Inputs / Select / DatePicker
+   =============================== */
+.applyLeavePage .sapMInputBase,
+.applyLeavePage .sapMSelect,
+.applyLeavePage .sapMTextArea {
+    border-radius: 8px;
+}
+
+.applyLeavePage .sapMInputBaseInner,
+.applyLeavePage .sapMTextAreaInner {
+    padding: 0.6rem 0.75rem;
+}
+
+/* Disabled employee fields */
+.applyLeavePage .sapMInputDisabled {
+    opacity: 0.8;
+}
+
+/* Focus */
+.applyLeavePage .sapMInputBaseInner:focus,
+.applyLeavePage .sapMTextAreaInner:focus {
+    box-shadow: 0 0 0 2px var(--sapHighlightColor);
+}
+
+/* ===============================
+   Apply Button
+   =============================== */
+.applyLeavePage .sapMBtnEmphasized {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.applyLeavePage .sapMBtnEmphasized:hover {
+    transform: translateY(-1px);
+    transition: all 0.15s ease-in-out;
+}
+
+/* ===============================
+   Sections (Approver / Holidays)
+   =============================== */
+.applyLeavePage .applyLeaveSection {
+    background: var(--sapGroup_ContentBackground);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Titles */
+.applyLeavePage .sapMTitleLevelH4 {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+/* Approver Name */
+.applyLeavePage .applyLeaveApprover {
+    color: var(--sapHighlightColor);
+    font-weight: 700;
+}
+
+/* ===============================
+   Holiday List
+   =============================== */
+.applyLeavePage .applyLeaveHolidayList {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.applyLeavePage .sapMLIB {
+    padding: 0.75rem 1rem;
+}
+
+.applyLeavePage .sapMLIB:hover {
+    background-color: var(--sapList_Hover_Background);
+}
+
+.applyLeavePage .sapMListNoData {
+    font-style: italic;
+    color: var(--sapNeutralTextColor);
+}
+
+
+
+
+
+
+/* ===============================
+   Holiday Page – Root
+   =============================== */
+.holidayPage {
+    background: var(--sapBackgroundColor);
+}
+
+/* ===============================
+   Holiday List Container
+   =============================== */
+.holidayPage .holidayList {
+    margin: 1rem;
+    border-radius: 12px;
+    background: var(--sapGroup_ContentBackground);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* ===============================
+   Holiday List Item
+   =============================== */
+.holidayPage .holidayListItem {
+    padding: 0.75rem 1rem;
+}
+
+/* Title */
+.holidayPage .sapMSLITitle {
+    font-weight: 700;
+    color: var(--sapTextColor);
+}
+
+/* Description */
+.holidayPage .sapMSLIDescription {
+    color: var(--sapContent_LabelColor);
+}
+
+/* Date (Info text) */
+.holidayPage .sapMSLIInfo {
+    font-weight: 600;
+}
+
+/* ===============================
+   Icon Styling
+   =============================== */
+.holidayPage .sapUiIcon {
+    color: var(--sapHighlightColor);
+}
+
+/* ===============================
+   Hover Effect
+   =============================== */
+.holidayPage .sapMLIB:hover {
+    background-color: var(--sapList_Hover_Background);
+    transition: background-color 0.15s ease-in-out;
+}
+
+/* ===============================
+   Growing Indicator
+   =============================== */
+.holidayPage .sapMGrowingListTrigger {
+    font-weight: 600;
+}
+
+
+
+
+/* ===============================
+   Profile Dialog Base
+   =============================== */
+.profileDialog .sapMDialogSection {
+    background: var(--sapBackgroundColor);
+}
+
+.profileContent {
+    background: var(--sapGroup_ContentBackground);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+/* ===============================
+   Header
+   =============================== */
+.profileHeader {
+    border-bottom: 1px solid var(--sapGroup_TitleBorderColor);
+    padding-bottom: 0.75rem;
+}
+
+.profileAvatar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.profileUserName {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* ===============================
+   Leave Section
+   =============================== */
+.profileLeaveList {
+    margin-top: 0.75rem;
+}
+
+.profileLeaveItem {
+    padding: 0.75rem 0;
+}
+
+.profileLeaveTitle {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+/* ===============================
+   Leave Boxes
+   =============================== */
+.profileLeaveStats {
+    gap: 0.5rem;
+}
+
+.leaveBox {
+    flex: 1;
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    text-align: center;
+    background: var(--sapList_Background);
+}
+
+.leaveBox Text:first-child {
+    font-size: 0.75rem;
+    color: var(--sapContent_LabelColor);
+}
+
+.leaveBox Text:last-child {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Status Colors */
+.leaveBox.used {
+    background: rgba(255, 99, 71, 0.12);
+}
+
+.leaveBox.pending {
+    background: rgba(255, 193, 7, 0.18);
+}
+
+.leaveBox.remaining {
+    background: rgba(76, 175, 80, 0.18);
+}
+
+
+/* ===============================
+   Notifications Section
+   =============================== */
+.notificationSection {
+    margin-top: 1rem;
+}
+
+/* Header row */
+.notificationHeader {
+    margin-bottom: 0.75rem;
+}
+
+/* Count badge */
+.notificationCount {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--sapHighlightColor);
+}
+
+/* ===============================
+   Notification List
+   =============================== */
+.notificationList {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Base item */
+.notificationItem {
+    padding: 0.75rem 1rem;
+    border-left: 4px solid transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Hover */
+.notificationList .sapMLIB:hover {
+    background-color: var(--sapList_Hover_Background);
+}
+
+/* ===============================
+   Unread vs Read
+   =============================== */
+.notificationItem.unread {
+    background: rgba(33, 150, 243, 0.08);
+    border-left-color: var(--sapHighlightColor);
+}
+
+.notificationItem.read {
+    opacity: 0.7;
+}
+
+/* Title */
+.notificationList .sapMSLITitle {
+    font-weight: 600;
+}
+
+/* Description (timestamp) */
+.notificationList .sapMSLIDescription {
+    font-size: 0.75rem;
+    color: var(--sapContent_LabelColor);
+}
+
+/* Info (type tag) */
+.notificationList .sapMSLIInfo {
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+div#__list3-nodata-text {
+    padding-right: 0.5rem;
+}

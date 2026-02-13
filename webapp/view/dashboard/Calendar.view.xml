@@ -1,0 +1,43 @@
+<mvc:View
+    controllerName="sample.project3.controller.dashboard.Calendar"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:unified="sap.ui.unified"
+>
+    <Page title="{i18n>calendar.title}">
+        <PlanningCalendar
+            id="mgrPlanningCalendar"
+            viewKey="Day"
+            appointmentsVisualization="Filled"
+            rows="{calendarModel>/rows}"
+            appointmentSelect="onAppointmentSelect"
+        >
+            <rows>
+                <PlanningCalendarRow
+                    title="{calendarModel>empName}"
+                    enableAppointmentsDragAndDrop="true"
+                    appointmentDrop="onAppointmentDrop"
+                    appointments="{
+                        path: 'calendarModel>appointments',
+                        templateShareable: false
+                    }"
+                >
+                    <appointments>
+                        <unified:CalendarAppointment
+                            startDate="{calendarModel>startDate}"
+                            endDate="{calendarModel>endDate}"
+                            title="{calendarModel>title}"
+                            type="{
+                            parts: [
+            'calendarModel>status',
+            'calendarModel>isOverlap'
+        ],
+        formatter: '.formatter.appointmentType'
+                            }"
+                        />
+                    </appointments>
+                </PlanningCalendarRow>
+            </rows>
+        </PlanningCalendar>
+    </Page>
+</mvc:View>

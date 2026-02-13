@@ -1,0 +1,100 @@
+{
+  "employees": [
+    {
+      "empId": "E101",
+      "name": "Rahul Sharma",
+      "image":"../images/rahulSharma.jpeg",
+      "position": "Software Engineer",
+      "email": "rahul.sharma@company.com",
+      "phone": "9876543210",
+      "password": "emp123",
+      "role": "EMPLOYEE",
+      "managerId": "M201",
+      "leaveBalance": {
+        "sick": { "total": 10, "used": 2, "remaining": 8,"pending": 0},
+        "casual": { "total": 8, "used": 1, "remaining": 7,"pending": 3},
+        "annual": { "total": 15, "used": 5, "remaining": 10,"pending": 0}
+      }
+    },
+    {
+      "empId": "E102",
+      "name": "Anita Verma",
+       "image":"../images/anitaVerma.jpg",
+      "position": "UI5 Developer",
+      "email": "anita.verma@company.com",
+      "phone": "9876543221",
+      "password": "emp123",
+      "role": "EMPLOYEE",
+      "managerId": "M201",
+      "leaveBalance": {
+        "sick": { "total": 10, "used": 0, "remaining": 10 ,"pending": 2},
+        "casual": { "total": 8, "used": 2, "remaining": 6 ,"pending": 0},
+        "annual": { "total": 15, "used": 3, "remaining": 12 ,"pending": 9}
+      }
+    },
+    {
+      "empId": "E103",
+      "name": "Aman Gupta",
+       "image":"../images/amanGupta.jpg",
+      "position": "Business Analyst",
+      "email": "aman.gupta@company.com",
+      "phone": "9876543232",
+      "password": "emp123",
+      "role": "EMPLOYEE",
+      "managerId": "M202",
+      "leaveBalance": {
+        "sick": { "total": 10, "used": 1, "remaining": 9 ,"pending": 0},
+        "casual": { "total": 8, "used": 0, "remaining": 8 ,"pending": 0},
+        "annual": { "total": 15, "used": 4, "remaining": 11 ,"pending": 1}
+      }
+    },
+    {
+      "empId": "M201",
+      "name": "Suresh Mehta",
+       "image":"../images/sureshMehta.jpg",
+      "position": "Engineering Manager",
+      "email": "suresh.mehta@company.com",
+      "phone": "9876543243",
+      "password": "mgr123",
+      "role": "MANAGER",
+      "managerId": "M301",
+      "leaveBalance": {
+        "sick": { "total": 12, "used": 0, "remaining": 12 ,"pending": 0},
+        "casual": { "total": 10, "used": 0, "remaining": 10 ,"pending": 0},
+        "annual": { "total": 18, "used": 0, "remaining": 18,"pending": 0 }
+      }
+    },
+    {
+      "empId": "M202",
+      "name": "Neha Kapoor",
+       "image":"../images/nehaKapoor.jpg",
+      "position": "Delivery Manager",
+      "email": "neha.kapoor@company.com",
+      "phone": "9876543254",
+      "password": "mgr123",
+      "role": "MANAGER",
+      "managerId": "M301",
+      "leaveBalance": {
+        "sick": { "total": 12, "used": 0, "remaining": 12 ,"pending": 0},
+        "casual": { "total": 10, "used": 0, "remaining": 10,"pending": 0 },
+        "annual": { "total": 18, "used": 0, "remaining": 18 ,"pending": 0}
+      }
+    },
+    {
+      "empId": "M301",
+      "name": "Arjun Malhotra",
+       "image":"../images/arjunMalhotra.jpg",
+      "position": "Director of Engineering",
+      "email": "arjun.malhotra@company.com",
+      "phone": "9876543265",
+      "password": "mgr123",
+      "role": "MANAGER",
+      "managerId": null,
+      "leaveBalance": {
+        "sick": { "total": 15, "used": 0, "remaining": 15 ,"pending": 0},
+        "casual": { "total": 12, "used": 0, "remaining": 12,"pending": 0 },
+        "annual": { "total": 20, "used": 0, "remaining": 20,"pending": 0 }
+      }
+    }
+  ]
+}

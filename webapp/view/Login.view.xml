@@ -1,0 +1,73 @@
+<mvc:View
+    controllerName="sample.project3.controller.Login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="page"
+        title="{i18n>login.page.title}"
+        backgroundDesign="Solid">
+
+        <content>
+            <VBox
+                width="100%"
+                height="100%"
+                alignItems="Center"
+                justifyContent="Center"
+                class="sapUiLargeMarginTop">
+
+                <Panel
+                    headerText="{i18n>login.panel.title}"
+                    width="360px"
+                    expandable="false"
+                    backgroundDesign="Translucent"
+                    class="sapUiResponsiveMargin">
+
+                    <VBox
+                        class="sapUiMediumMargin"
+                        renderType="Bare">
+
+                        <!-- User ID -->
+                        <Label
+                            text="{i18n>login.label.userId}"
+                            design="Bold"/>
+
+                        <Input
+                            id="idInput"
+                            placeholder="{i18n>login.placeholder.userId}"
+                            value="{login>/userId}"
+                            width="100%"/>
+
+                        <!-- Password -->
+                        <Label
+                            text="{i18n>login.label.password}"
+                            design="Bold"
+                            class="sapUiSmallMarginTop"/>
+
+                        <Input
+                            id="pwdInput"
+                            type="Password"
+                            placeholder="{i18n>login.placeholder.password}"
+                            value="{login>/password}"
+                            width="100%"/>
+
+                        <!-- Button -->
+                        <HBox
+                            class="sapUiMediumMarginTop"
+                            justifyContent="Center">
+
+                            <Button
+                                text="{i18n>login.button.login}"
+                                type="Emphasized"
+                                width="100%"
+                                press="onLogin"/>
+
+                        </HBox>
+
+                    </VBox>
+                </Panel>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

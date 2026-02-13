@@ -1,0 +1,16 @@
+{
+  "holidays": [
+    { "date": "2026-01-01", "name": "New Year", "occasion": "New Year Celebration" },
+    { "date": "2026-01-26", "name": "Republic Day", "occasion": "National Holiday" },
+    { "date": "2026-03-08", "name": "Holi", "occasion": "Festival of Colors" },
+    { "date": "2026-04-10", "name": "Good Friday", "occasion": "Christian Holiday" },
+    { "date": "2026-05-01", "name": "Labour Day", "occasion": "Workers’ Day" },
+    { "date": "2026-06-17", "name": "Bakrid", "occasion": "Islamic Festival" },
+    { "date": "2026-08-15", "name": "Independence Day", "occasion": "National Holiday" },
+    { "date": "2026-08-29", "name": "Raksha Bandhan", "occasion": "Sibling Festival" },
+    { "date": "2026-10-02", "name": "Gandhi Jayanti", "occasion": "National Holiday" },
+    { "date": "2026-10-20", "name": "Dussehra", "occasion": "Victory of Good over Evil" },
+    { "date": "2026-11-01", "name": "Diwali", "occasion": "Festival of Lights" },
+    { "date": "2026-12-25", "name": "Christmas", "occasion": "Christian Festival" }
+  ]
+}
